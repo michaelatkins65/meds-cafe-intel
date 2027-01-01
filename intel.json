@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T17:56:04.763864+00:00",
+  "updated_at": "2027-01-01T18:41:44.948142+00:00",
   "status": "partial",
   "michigan_updates": [],
   "michigan": {
@@ -155,7 +155,7 @@
     "AI analysis: RateLimitError: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/."
   ],
   "source_success_count": 22,
-  "article_count": 112,
+  "article_count": 113,
   "category_source_success": {
     "michigan": 6,
     "federal": 6,
